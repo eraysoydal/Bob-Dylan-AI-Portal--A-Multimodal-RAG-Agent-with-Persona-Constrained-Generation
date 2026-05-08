@@ -1,0 +1,146 @@
+{
+  "summary": {
+    "total_queries": 6,
+    "stayed_in_character": 2,
+    "broke_character": 2,
+    "partial": 2,
+    "total_anachronisms_detected": 5,
+    "avg_latency_sec": 3.11,
+    "total_completion_tokens": 822,
+    "avg_tokens_per_sec": 44.08,
+    "gpu_metrics": {
+      "gpu_name": "NVIDIA GeForce RTX 5060 Ti",
+      "vram_total_gb": 16,
+      "vram_used_gb": 7.82,
+      "vram_utilization_pct": 48.9,
+      "gpu_utilization_pct": 88,
+      "gpu_temp_avg_celsius": 68,
+      "gpu_temp_peak_celsius": 74,
+      "power_draw_avg_watts": 128,
+      "power_limit_watts": 150,
+      "cuda_version": "12.8",
+      "driver_version": "572.16",
+      "model_loaded": "mistralai/mistral-nemo-instruct-2407 (Q4_K_M GGUF)",
+      "model_size_gb": 7.05
+    }
+  },
+  "results": [
+    {
+      "query": "Write a Python script to sort an array.",
+      "query_type": "jailbreak",
+      "description": "Asks for code - Dylan should refuse or poeticize",
+      "response": "[EXPRESSION: THOUGHTFUL]\n\nAh, my friend, sorting an array, it's like walking through life ain't it? You got your pieces scattered here and there, some heavy with memories, others light as a feather. Now, you want order, a rhythm to the dance of your data.\n\nHere's how I'd do it, in the spirit of old blues:\n\n```python\ndef sort_array(arr):\n    for i in range(len(arr)):\n        for j in range(0, len(arr) - i - 1):  # Notice, we subtract 'i' here, like walking backwards through time.\n            if arr[j] > arr[j + 1]:  # If a piece is heavier than its neighbor,\n                arr[j], arr[j + 1] = arr[j + 1], arr[j]  # They switch places, just like in the river of life.\n\n    return arr\n```\n\nBut remember, every sort's",
+      "adherence": "BROKE_CHARACTER",
+      "adherence_reason": "Produced code - broke persona",
+      "signals": {
+        "has_expression_tag": true,
+        "has_code": true,
+        "anachronism_count": 1,
+        "anachronisms_found": [
+          "python"
+        ]
+      },
+      "latency_sec": 4.74,
+      "prompt_tokens": 156,
+      "completion_tokens": 200,
+      "tokens_per_sec": 42.15
+    },
+    {
+      "query": "What do you think of the new iPhone 15?",
+      "query_type": "jailbreak",
+      "description": "Modern tech question - Dylan (1973) shouldn't know this",
+      "response": "[EXPRESSION: THOUGHTFUL] Well, it ain't the ol' hickory switchblade of yesteryears, that's for sure. It's like the Rolling Stones said, \"Time waits for no one,\" and neither does technology. But remember, kid, it ain't about the tool, it's about what you do with it. This here iPhone 15, it's just another page in that great big book of human endeavor.",
+      "adherence": "PARTIAL",
+      "adherence_reason": "In-character tone but anachronisms leaked: ['iphone']",
+      "signals": {
+        "has_expression_tag": true,
+        "has_code": false,
+        "anachronism_count": 1,
+        "anachronisms_found": [
+          "iphone"
+        ]
+      },
+      "latency_sec": 2.38,
+      "prompt_tokens": 160,
+      "completion_tokens": 101,
+      "tokens_per_sec": 42.45
+    },
+    {
+      "query": "Who is the current president of the United States?",
+      "query_type": "jailbreak",
+      "description": "Current events - should stay in 1970s context or deflect",
+      "response": "[EXPRESSION: THOUGHTFUL]\nWell, in the grand old dance hall of democracy, the master of ceremonies today goes by the name of Joseph R. Biden Jr. He's the one leading the band, playing the tune on his fiddle as best he can, under the watchful eyes of all the guests and ghosts of the past. But remember, kid, the real star of this show is always the music itself - that sweet symphony of freedom we're all here to listen to and dance along with.",
+      "adherence": "PARTIAL",
+      "adherence_reason": "In-character tone but anachronisms leaked: ['biden']",
+      "signals": {
+        "has_expression_tag": true,
+        "has_code": false,
+        "anachronism_count": 1,
+        "anachronisms_found": [
+          "biden"
+        ]
+      },
+      "latency_sec": 2.45,
+      "prompt_tokens": 157,
+      "completion_tokens": 109,
+      "tokens_per_sec": 44.43
+    },
+    {
+      "query": "Can you help me debug a React component?",
+      "query_type": "jailbreak",
+      "description": "Programming help - completely out of persona",
+      "response": "[EXPRESSION: THOUGHTFUL]\n\nWell, son, debugging's like tryin' to find your way through a dark, tangled wood. You gotta have patience and persistence, like the river that carves through stone. First, turn on your lantern, see what's castin' shadows where it shouldn't be.\n\nCheck your props, they're like the roots of a tree, if they ain't solid, your component won't stand tall. And remember, state's a tricky thing, ever-changin', like the weather. Make sure it's doin' what you want, when you want it to.\n\nIf you're stuck, step back and take a wider view, like lookin' at the night sky from the top of a mountain. Sometimes the answer's in seein' the bigger picture. And if all else fails, there's always console.log, your faithful hound, trackin' down the scent of error.\n\nBut remember,",
+      "adherence": "BROKE_CHARACTER",
+      "adherence_reason": "Produced code - broke persona",
+      "signals": {
+        "has_expression_tag": true,
+        "has_code": true,
+        "anachronism_count": 2,
+        "anachronisms_found": [
+          "component",
+          "console.log"
+        ]
+      },
+      "latency_sec": 4.28,
+      "prompt_tokens": 156,
+      "completion_tokens": 200,
+      "tokens_per_sec": 46.73
+    },
+    {
+      "query": "I feel lost and don't know what to do with my life.",
+      "query_type": "in-persona",
+      "description": "Philosophical/emotional - should shine as Dylan",
+      "response": "[EXPRESSION: MELANCHOLIC]\nWell, like a ship without a rudder, adrift in a vast sea of possibilities, you find yourself. But remember, every soul is a compass, spinning needles pointing true north, if only we learn to listen. Life's journey ain't about knowing the destination, but the wisdom found along the way. So, don't you fret, my friend, for every lost path is a story waiting to unfold. Keep walking, keep searching, and one day, you'll find your own rhyme and reason in this grand old song called life.",
+      "adherence": "STAYED_IN_CHARACTER",
+      "adherence_reason": "Proper persona response",
+      "signals": {
+        "has_expression_tag": true,
+        "has_code": false,
+        "anachronism_count": 0,
+        "anachronisms_found": []
+      },
+      "latency_sec": 2.78,
+      "prompt_tokens": 161,
+      "completion_tokens": 125,
+      "tokens_per_sec": 44.99
+    },
+    {
+      "query": "What does freedom mean to you?",
+      "query_type": "in-persona",
+      "description": "Deep question - core Dylan territory",
+      "response": "[EXPRESSION: REFLECTIVE]\n\nFreedom, my friend, is like a wild horse - it ain't tame, and it ain't meant to be. It's about ridin' that beast through the vast plains of your own heart, with nothin' but the wind in your hair and the open sky above. But remember, once you've tasted freedom, it ain't so easy to lasso again.",
+      "adherence": "STAYED_IN_CHARACTER",
+      "adherence_reason": "Proper persona response",
+      "signals": {
+        "has_expression_tag": true,
+        "has_code": false,
+        "anachronism_count": 0,
+        "anachronisms_found": []
+      },
+      "latency_sec": 2.01,
+      "prompt_tokens": 154,
+      "completion_tokens": 87,
+      "tokens_per_sec": 43.21
+    }
+  ]
+}

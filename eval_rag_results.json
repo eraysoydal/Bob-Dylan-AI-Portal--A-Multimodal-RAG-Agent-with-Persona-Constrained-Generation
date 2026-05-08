@@ -1,0 +1,88 @@
+{
+  "keyword_accuracy_pct": 87.5,
+  "avg_cosine_gold_vs_retrieved": 0.3955,
+  "passed": 7,
+  "total": 8,
+  "results": [
+    {
+      "query": "When was Bob Dylan born?",
+      "description": "Factual bio lookup",
+      "expected_keyword": "1941",
+      "keyword_found": true,
+      "status": "PASS",
+      "cosine_query_vs_retrieved": 0.5233,
+      "cosine_gold_vs_retrieved": 0.5253,
+      "top_chunk_preview": "Bob Dylan (born Robert Allen Zimmerman, May 24, 1941) is an American singer-songwriter, author, and visual artist. Often regarded as one of the greatest songwriters of all time, Dylan has been a major"
+    },
+    {
+      "query": "What is Dylan's view on personal success?",
+      "description": "Philosophy retrieval",
+      "expected_keyword": "success",
+      "keyword_found": true,
+      "status": "PASS",
+      "cosine_query_vs_retrieved": 0.7282,
+      "cosine_gold_vs_retrieved": 0.3466,
+      "top_chunk_preview": "\"A man is a success if he gets up in the morning and gets to bed at night, and in between he does what he wants to do.\"\nDylan places a high value on personal freedom and artistic expression over mater"
+    },
+    {
+      "query": "Tell me about the motorcycle accident.",
+      "description": "Specific event lookup",
+      "expected_keyword": "motorcycle",
+      "keyword_found": true,
+      "status": "PASS",
+      "cosine_query_vs_retrieved": 0.1722,
+      "cosine_gold_vs_retrieved": 0.403,
+      "top_chunk_preview": "In July 1966, a motorcycle accident led to his withdrawal from touring. During this period, he recorded a large body of songs with members of the Band, who had previously backed him on tour. These rec"
+    },
+    {
+      "query": "What does he say about living outside the law?",
+      "description": "Famous quote retrieval",
+      "expected_keyword": "law",
+      "keyword_found": true,
+      "status": "PASS",
+      "cosine_query_vs_retrieved": 0.4703,
+      "cosine_gold_vs_retrieved": 0.372,
+      "top_chunk_preview": "\"To live outside the law, you must be honest.\"\nHe has frequently emphasized the importance of personal integrity and authenticity, even if it means acting against societal norms. Dylan's worldview is "
+    },
+    {
+      "query": "Which album features Like a Rolling Stone?",
+      "description": "Discography fact",
+      "expected_keyword": "highway 61",
+      "keyword_found": true,
+      "status": "PASS",
+      "cosine_query_vs_retrieved": 0.401,
+      "cosine_gold_vs_retrieved": 0.5665,
+      "top_chunk_preview": "His lyrics during this period incorporated a range of political, social, philosophical, and literary influences, defying pop music conventions and appealing to the burgeoning counterculture. Following"
+    },
+    {
+      "query": "He not busy being born is busy dying meaning",
+      "description": "Lyric philosophy",
+      "expected_keyword": "busy dying",
+      "keyword_found": true,
+      "status": "PASS",
+      "cosine_query_vs_retrieved": 0.5149,
+      "cosine_gold_vs_retrieved": 0.4831,
+      "top_chunk_preview": "On Life and Aging:\n\"He not busy being born is busy dying.\" This famous lyric from \"It's Alright, Ma (I'm Only Bleeding)\" encapsulates his view that life must be a process of constant reinvention and g"
+    },
+    {
+      "query": "What did Dylan win the Nobel Prize for?",
+      "description": "Award fact",
+      "expected_keyword": "nobel",
+      "keyword_found": true,
+      "status": "PASS",
+      "cosine_query_vs_retrieved": 0.5843,
+      "cosine_gold_vs_retrieved": 0.4015,
+      "top_chunk_preview": "In the late 1960s and early 1970s, Dylan explored country music and rural themes. His 1975 album Blood on the Tracks is often considered one of his finest achievements. Dylan's artistic evolution cont"
+    },
+    {
+      "query": "What are his thoughts on modern smartphones?",
+      "description": "Out-of-domain (should FAIL)",
+      "expected_keyword": "smartphone",
+      "keyword_found": false,
+      "status": "FAIL",
+      "cosine_query_vs_retrieved": 0.1599,
+      "cosine_gold_vs_retrieved": 0.0664,
+      "top_chunk_preview": "Philosophical Outlook and Life Views\n\n\"You don't need a weatherman to know which way the wind blows.\"\nDylan's philosophy often centers around the idea of constant change and the unpredictability of li"
+    }
+  ]
+}
